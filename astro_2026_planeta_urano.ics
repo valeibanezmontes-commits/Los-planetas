@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Urano
+COLOR:turquoise
+X-APPLE-CALENDAR-COLOR:turquoise
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:68f62cad61631271@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260204T023324Z
+DTEND:20260204T043324Z
+SUMMARY:♅ Urano estaciona directo
+DESCRIPTION:Estación de Urano: pasa a movimiento directo en Tauro.\n\nCon
+ sejo: revisar antes de avanzar.
+CATEGORIES:Urano\,Retrogradación
+COLOR:turquoise
+X-APPLE-CALENDAR-COLOR:turquoise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2a2bf0e8350d025@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260426T005119Z
+DTEND:20260426T015119Z
+SUMMARY:♅ Urano entra en Géminis
+DESCRIPTION:Urano ingresa en ♊ Géminis.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Urano\,Cambio de signo
+COLOR:turquoise
+X-APPLE-CALENDAR-COLOR:turquoise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abcf43b8711ad0ca@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260910T182721Z
+DTEND:20260910T202721Z
+SUMMARY:♅ Urano estaciona retrógrado
+DESCRIPTION:Estación de Urano: pasa a movimiento retrógrado en Géminis.\n
+ \nConsejo: revisar antes de avanzar.
+CATEGORIES:Urano\,Retrogradación
+COLOR:turquoise
+X-APPLE-CALENDAR-COLOR:turquoise
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

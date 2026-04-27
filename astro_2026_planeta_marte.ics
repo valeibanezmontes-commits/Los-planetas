@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Marte
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:eb60e372fe2cb005@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260123T091645Z
+DTEND:20260123T101645Z
+SUMMARY:♂ Marte entra en Acuario
+DESCRIPTION:Marte ingresa en ♒ Acuario.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37df19ed9573e1f1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260302T141551Z
+DTEND:20260302T151551Z
+SUMMARY:♂ Marte entra en Piscis
+DESCRIPTION:Marte ingresa en ♓ Piscis.\n\nConsejo: observá el cambio de t
+ ono y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84fc14e8998a6949@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260409T193611Z
+DTEND:20260409T203611Z
+SUMMARY:♂ Marte entra en Aries
+DESCRIPTION:Marte ingresa en ♈ Aries.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d482f1415cbb622@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260518T222529Z
+DTEND:20260518T232529Z
+SUMMARY:♂ Marte entra en Tauro
+DESCRIPTION:Marte ingresa en ♉ Tauro.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a1342ff8e1d2c6d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260628T192914Z
+DTEND:20260628T202914Z
+SUMMARY:♂ Marte entra en Géminis
+DESCRIPTION:Marte ingresa en ♊ Géminis.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1696ead64284efdc@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260811T083030Z
+DTEND:20260811T093030Z
+SUMMARY:♂ Marte entra en Cáncer
+DESCRIPTION:Marte ingresa en ♋ Cáncer.\n\nConsejo: observá el cambio de t
+ ono y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62ef61bd4ca8440f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260928T024852Z
+DTEND:20260928T034852Z
+SUMMARY:♂ Marte entra en Leo
+DESCRIPTION:Marte ingresa en ♌ Leo.\n\nConsejo: observá el cambio de tono
+  y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a14aae6429afdb57@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261125T233704Z
+DTEND:20261126T003704Z
+SUMMARY:♂ Marte entra en Virgo
+DESCRIPTION:Marte ingresa en ♍ Virgo.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Marte\,Cambio de signo
+COLOR:red
+X-APPLE-CALENDAR-COLOR:red
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

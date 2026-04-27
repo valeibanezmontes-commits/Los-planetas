@@ -1,0 +1,258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Mercurio
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:98c5344b56e59853@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260101T211042Z
+DTEND:20260101T221042Z
+SUMMARY:☿ Mercurio entra en Capricornio
+DESCRIPTION:Mercurio ingresa en ♑ Capricornio.\n\nConsejo: observá el cam
+ bio de tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fcd91cc376bcbfe@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260120T164111Z
+DTEND:20260120T174111Z
+SUMMARY:☿ Mercurio entra en Acuario
+DESCRIPTION:Mercurio ingresa en ♒ Acuario.\n\nConsejo: observá el cambio 
+ de tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a330b9386146822@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260206T224804Z
+DTEND:20260206T234804Z
+SUMMARY:☿ Mercurio entra en Piscis
+DESCRIPTION:Mercurio ingresa en ♓ Piscis.\n\nConsejo: observá el cambio d
+ e tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c1faeaa253fac871@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260226T064814Z
+DTEND:20260226T084814Z
+SUMMARY:☿ Mercurio estaciona retrógrado
+DESCRIPTION:Estación de Mercurio: pasa a movimiento retrógrado en Piscis.
+ \n\nConsejo: revisar antes de avanzar.
+CATEGORIES:Mercurio\,Retrogradación
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a6141bc31d210184@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260320T193254Z
+DTEND:20260320T213254Z
+SUMMARY:☿ Mercurio estaciona directo
+DESCRIPTION:Estación de Mercurio: pasa a movimiento directo en Piscis.\n\
+ nConsejo: revisar antes de avanzar.
+CATEGORIES:Mercurio\,Retrogradación
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21f664ba0e25d626@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260415T032130Z
+DTEND:20260415T042130Z
+SUMMARY:☿ Mercurio entra en Aries
+DESCRIPTION:Mercurio ingresa en ♈ Aries.\n\nConsejo: observá el cambio de
+  tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18d5c4bd05ce86a4@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260503T025656Z
+DTEND:20260503T035656Z
+SUMMARY:☿ Mercurio entra en Tauro
+DESCRIPTION:Mercurio ingresa en ♉ Tauro.\n\nConsejo: observá el cambio de
+  tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8a0a4275298330@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260517T102624Z
+DTEND:20260517T112624Z
+SUMMARY:☿ Mercurio entra en Géminis
+DESCRIPTION:Mercurio ingresa en ♊ Géminis.\n\nConsejo: observá el cambio 
+ de tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d15550bf92cef572@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260601T115543Z
+DTEND:20260601T125543Z
+SUMMARY:☿ Mercurio entra en Cáncer
+DESCRIPTION:Mercurio ingresa en ♋ Cáncer.\n\nConsejo: observá el cambio d
+ e tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd029bf0e5f1b90@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260629T173559Z
+DTEND:20260629T193559Z
+SUMMARY:☿ Mercurio estaciona retrógrado
+DESCRIPTION:Estación de Mercurio: pasa a movimiento retrógrado en Cáncer.
+ \n\nConsejo: revisar antes de avanzar.
+CATEGORIES:Mercurio\,Retrogradación
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b19dd50320722787@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260723T225755Z
+DTEND:20260724T005755Z
+SUMMARY:☿ Mercurio estaciona directo
+DESCRIPTION:Estación de Mercurio: pasa a movimiento directo en Cáncer.\n\
+ nConsejo: revisar antes de avanzar.
+CATEGORIES:Mercurio\,Retrogradación
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d02ef56de5195d58@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260809T162823Z
+DTEND:20260809T172823Z
+SUMMARY:☿ Mercurio entra en Leo
+DESCRIPTION:Mercurio ingresa en ♌ Leo.\n\nConsejo: observá el cambio de t
+ ono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba298a7cb19e5782@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260825T110413Z
+DTEND:20260825T120413Z
+SUMMARY:☿ Mercurio entra en Virgo
+DESCRIPTION:Mercurio ingresa en ♍ Virgo.\n\nConsejo: observá el cambio de
+  tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3087ae608c21f36@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260910T162038Z
+DTEND:20260910T172038Z
+SUMMARY:☿ Mercurio entra en Libra
+DESCRIPTION:Mercurio ingresa en ♎ Libra.\n\nConsejo: observá el cambio de
+  tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef6669e68f5d14f1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260930T114424Z
+DTEND:20260930T124424Z
+SUMMARY:☿ Mercurio entra en Escorpio
+DESCRIPTION:Mercurio ingresa en ♏ Escorpio.\n\nConsejo: observá el cambio
+  de tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47bb3bab55272bc9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261024T071248Z
+DTEND:20261024T091248Z
+SUMMARY:☿ Mercurio estaciona retrógrado
+DESCRIPTION:Estación de Mercurio: pasa a movimiento retrógrado en Escorpi
+ o.\n\nConsejo: revisar antes de avanzar.
+CATEGORIES:Mercurio\,Retrogradación
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8df95be69c65383d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261113T155357Z
+DTEND:20261113T175357Z
+SUMMARY:☿ Mercurio estaciona directo
+DESCRIPTION:Estación de Mercurio: pasa a movimiento directo en Escorpio.\
+ n\nConsejo: revisar antes de avanzar.
+CATEGORIES:Mercurio\,Retrogradación
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65bae6be996455c2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261206T083320Z
+DTEND:20261206T093320Z
+SUMMARY:☿ Mercurio entra en Sagitario
+DESCRIPTION:Mercurio ingresa en ♐ Sagitario.\n\nConsejo: observá el cambi
+ o de tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d82a6eb082f42b50@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261225T182229Z
+DTEND:20261225T192229Z
+SUMMARY:☿ Mercurio entra en Capricornio
+DESCRIPTION:Mercurio ingresa en ♑ Capricornio.\n\nConsejo: observá el cam
+ bio de tono y ajustá intención.
+CATEGORIES:Mercurio\,Cambio de signo
+COLOR:lightblue
+X-APPLE-CALENDAR-COLOR:lightblue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

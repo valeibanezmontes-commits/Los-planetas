@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Sol
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7b67eab962a4e8d8@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260120T014456Z
+DTEND:20260120T024456Z
+SUMMARY:☉ Sol entra en Acuario
+DESCRIPTION:Sol ingresa en ♒ Acuario.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3f21614107892de@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260218T155156Z
+DTEND:20260218T165156Z
+SUMMARY:☉ Sol entra en Piscis
+DESCRIPTION:Sol ingresa en ♓ Piscis.\n\nConsejo: observá el cambio de ton
+ o y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63a990530a572519@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260320T144558Z
+DTEND:20260320T154558Z
+SUMMARY:☉ Sol entra en Aries
+DESCRIPTION:Sol ingresa en ♈ Aries.\n\nConsejo: observá el cambio de tono
+  y ajustá intención.\n\nHito astral principal.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1bc2a895bf25dca@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260420T013907Z
+DTEND:20260420T023907Z
+SUMMARY:☉ Sol entra en Tauro
+DESCRIPTION:Sol ingresa en ♉ Tauro.\n\nConsejo: observá el cambio de tono
+  y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52a615bff6347afc@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260521T003644Z
+DTEND:20260521T013644Z
+SUMMARY:☉ Sol entra en Géminis
+DESCRIPTION:Sol ingresa en ♊ Géminis.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed19f537c364a3d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260621T082431Z
+DTEND:20260621T092431Z
+SUMMARY:☉ Sol entra en Cáncer
+DESCRIPTION:Sol ingresa en ♋ Cáncer.\n\nConsejo: observá el cambio de ton
+ o y ajustá intención.\n\nHito astral principal.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec54501f0762a6b0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260722T191305Z
+DTEND:20260722T201305Z
+SUMMARY:☉ Sol entra en Leo
+DESCRIPTION:Sol ingresa en ♌ Leo.\n\nConsejo: observá el cambio de tono y
+  ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac2a33bed13b873d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260823T021849Z
+DTEND:20260823T031849Z
+SUMMARY:☉ Sol entra en Virgo
+DESCRIPTION:Sol ingresa en ♍ Virgo.\n\nConsejo: observá el cambio de tono
+  y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0aa0ed61fe800d2@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260923T000513Z
+DTEND:20260923T010513Z
+SUMMARY:☉ Sol entra en Libra
+DESCRIPTION:Sol ingresa en ♎ Libra.\n\nConsejo: observá el cambio de tono
+  y ajustá intención.\n\nHito astral principal.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4de49d52028f824@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261023T093757Z
+DTEND:20261023T103757Z
+SUMMARY:☉ Sol entra en Escorpio
+DESCRIPTION:Sol ingresa en ♏ Escorpio.\n\nConsejo: observá el cambio de t
+ ono y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c9b6b6dd259ba39@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261122T072321Z
+DTEND:20261122T082321Z
+SUMMARY:☉ Sol entra en Sagitario
+DESCRIPTION:Sol ingresa en ♐ Sagitario.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42e08db14cab0cbc@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261221T205015Z
+DTEND:20261221T215015Z
+SUMMARY:☉ Sol entra en Capricornio
+DESCRIPTION:Sol ingresa en ♑ Capricornio.\n\nConsejo: observá el cambio d
+ e tono y ajustá intención.\n\nHito astral principal.
+CATEGORIES:Sol\,Cambio de signo
+COLOR:gold
+X-APPLE-CALENDAR-COLOR:gold
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

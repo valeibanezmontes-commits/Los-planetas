@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Venus
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c09e865f6e6046ae@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260117T124324Z
+DTEND:20260117T134324Z
+SUMMARY:♀ Venus entra en Acuario
+DESCRIPTION:Venus ingresa en ♒ Acuario.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c18db7890a51b420@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260210T101838Z
+DTEND:20260210T111838Z
+SUMMARY:♀ Venus entra en Piscis
+DESCRIPTION:Venus ingresa en ♓ Piscis.\n\nConsejo: observá el cambio de t
+ ono y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c867d247a810c4d@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260306T104545Z
+DTEND:20260306T114545Z
+SUMMARY:♀ Venus entra en Aries
+DESCRIPTION:Venus ingresa en ♈ Aries.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:277f781bd8f2726f@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260330T160052Z
+DTEND:20260330T170052Z
+SUMMARY:♀ Venus entra en Tauro
+DESCRIPTION:Venus ingresa en ♉ Tauro.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f08d4f73a887b360@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260424T040325Z
+DTEND:20260424T050325Z
+SUMMARY:♀ Venus entra en Géminis
+DESCRIPTION:Venus ingresa en ♊ Géminis.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fcd1da93fc97cc0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260519T010517Z
+DTEND:20260519T020517Z
+SUMMARY:♀ Venus entra en Cáncer
+DESCRIPTION:Venus ingresa en ♋ Cáncer.\n\nConsejo: observá el cambio de t
+ ono y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56c964267ebee079@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260613T104648Z
+DTEND:20260613T114648Z
+SUMMARY:♀ Venus entra en Leo
+DESCRIPTION:Venus ingresa en ♌ Leo.\n\nConsejo: observá el cambio de tono
+  y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66f9b65528d27924@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260709T172207Z
+DTEND:20260709T182207Z
+SUMMARY:♀ Venus entra en Virgo
+DESCRIPTION:Venus ingresa en ♍ Virgo.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62d803df2583fde1@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260806T191245Z
+DTEND:20260806T201245Z
+SUMMARY:♀ Venus entra en Libra
+DESCRIPTION:Venus ingresa en ♎ Libra.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a1bfb50ec9b37c5@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260910T080648Z
+DTEND:20260910T090648Z
+SUMMARY:♀ Venus entra en Escorpio
+DESCRIPTION:Venus ingresa en ♏ Escorpio.\n\nConsejo: observá el cambio de
+  tono y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9232b61b69eee2a@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261003T071551Z
+DTEND:20261003T091551Z
+SUMMARY:♀ Venus estaciona retrógrado
+DESCRIPTION:Estación de Venus: pasa a movimiento retrógrado en Escorpio.\
+ n\nConsejo: revisar antes de avanzar.
+CATEGORIES:Venus\,Retrogradación
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2780a8bfef6f2a5c@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261026T000000Z
+DTEND:20261026T010000Z
+SUMMARY:♀ Venus entra en Libra
+DESCRIPTION:Venus ingresa en ♎ Libra.\n\nConsejo: observá el cambio de to
+ no y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:242e52cfdf571823@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261114T002730Z
+DTEND:20261114T022730Z
+SUMMARY:♀ Venus estaciona directo
+DESCRIPTION:Estación de Venus: pasa a movimiento directo en Libra.\n\nCon
+ sejo: revisar antes de avanzar.
+CATEGORIES:Venus\,Retrogradación
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:852fe1d404c9eefb@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261204T081243Z
+DTEND:20261204T091243Z
+SUMMARY:♀ Venus entra en Escorpio
+DESCRIPTION:Venus ingresa en ♏ Escorpio.\n\nConsejo: observá el cambio de
+  tono y ajustá intención.
+CATEGORIES:Venus\,Cambio de signo
+COLOR:pink
+X-APPLE-CALENDAR-COLOR:pink
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

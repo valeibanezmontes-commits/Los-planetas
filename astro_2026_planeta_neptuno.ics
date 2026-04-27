@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Neptuno
+COLOR:deepskyblue
+X-APPLE-CALENDAR-COLOR:deepskyblue
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0a21d4fcd3d26854@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260126T174004Z
+DTEND:20260126T184004Z
+SUMMARY:♆ Neptuno entra en Aries
+DESCRIPTION:Neptuno ingresa en ♈ Aries.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Neptuno\,Cambio de signo
+COLOR:deepskyblue
+X-APPLE-CALENDAR-COLOR:deepskyblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46688b549c928de3@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260707T105439Z
+DTEND:20260707T125439Z
+SUMMARY:♆ Neptuno estaciona retrógrado
+DESCRIPTION:Estación de Neptuno: pasa a movimiento retrógrado en Aries.\n
+ \nConsejo: revisar antes de avanzar.
+CATEGORIES:Neptuno\,Retrogradación
+COLOR:deepskyblue
+X-APPLE-CALENDAR-COLOR:deepskyblue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e41768fcffb4b3c0@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261212T221722Z
+DTEND:20261213T001722Z
+SUMMARY:♆ Neptuno estaciona directo
+DESCRIPTION:Estación de Neptuno: pasa a movimiento directo en Aries.\n\nC
+ onsejo: revisar antes de avanzar.
+CATEGORIES:Neptuno\,Retrogradación
+COLOR:deepskyblue
+X-APPLE-CALENDAR-COLOR:deepskyblue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

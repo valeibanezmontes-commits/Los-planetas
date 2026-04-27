@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PG//Astro Digital//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astro 2026 — Saturno
+COLOR:gray
+X-APPLE-CALENDAR-COLOR:gray
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b9293acfa9ef1841@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260214T001134Z
+DTEND:20260214T011134Z
+SUMMARY:♄ Saturno entra en Aries
+DESCRIPTION:Saturno ingresa en ♈ Aries.\n\nConsejo: observá el cambio de 
+ tono y ajustá intención.
+CATEGORIES:Saturno\,Cambio de signo
+COLOR:gray
+X-APPLE-CALENDAR-COLOR:gray
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af27a5e212c05176@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20260726T195648Z
+DTEND:20260726T215648Z
+SUMMARY:♄ Saturno estaciona retrógrado
+DESCRIPTION:Estación de Saturno: pasa a movimiento retrógrado en Aries.\n
+ \nConsejo: revisar antes de avanzar.
+CATEGORIES:Saturno\,Retrogradación
+COLOR:gray
+X-APPLE-CALENDAR-COLOR:gray
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:699fcb846e453ca9@astro.local
+DTSTAMP:20260427T152559Z
+DTSTART:20261210T233102Z
+DTEND:20261211T013102Z
+SUMMARY:♄ Saturno estaciona directo
+DESCRIPTION:Estación de Saturno: pasa a movimiento directo en Aries.\n\nC
+ onsejo: revisar antes de avanzar.
+CATEGORIES:Saturno\,Retrogradación
+COLOR:gray
+X-APPLE-CALENDAR-COLOR:gray
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
